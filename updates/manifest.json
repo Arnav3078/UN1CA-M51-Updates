@@ -157,6 +157,23 @@
       "version": "5.3.1-11f92260",
       "incremental": 1794899502,
       "whats_new": "ChoiDujour Software Update UI Layout Fix, Automated Recovery OTA Flashing & LostPrime Kernel"
+    },
+    {
+      "datetime": 1795857743,
+      "device": "m51",
+      "filename": "UN1CA_5.4.0+-fef91947_20261128_m51-decrypted-sign.zip",
+      "id": "17478e0e2f4a943dd276ab34fb71a7c2008363f7698a0576ada9f2c0a0698a10",
+      "patch": "2026-10-05",
+      "size": 5852729753,
+      "urls": [
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.4.0-m51/UN1CA_5.4.0+-fef91947_20261128_m51-decrypted-sign.zip.00",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.4.0-m51/UN1CA_5.4.0+-fef91947_20261128_m51-decrypted-sign.zip.01",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.4.0-m51/UN1CA_5.4.0+-fef91947_20261128_m51-decrypted-sign.zip.02",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.4.0-m51/UN1CA_5.4.0+-fef91947_20261128_m51-decrypted-sign.zip.03"
+      ],
+      "version": "5.4.0-fef91947",
+      "incremental": 0,
+      "whats_new": "Fixed Settings App Crash, Media Playback Fix, One UI 9.5 App Lock & ChoiDujour UI Update"
     }
   ]
 }

@@ -7,6 +7,7 @@ What's new
 - Updated ChoiDujour Software Update UI with One UI 9.5 styling
 - Optimized Performance Mode & Adreno 618 GPU stability
 - Added App Lock Feature From One UI 9.5
+- Preserves Fingerprint And Face Unlock
 
 Notes
 

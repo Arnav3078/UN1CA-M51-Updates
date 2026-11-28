@@ -1,0 +1,13 @@
+UN1CA 5.4.0 (One UI 9.5) for Galaxy M51
+
+What's new
+
+- Fixed Settings app crash when opening Hide Installed Apps and Hide Developer Status
+- Fixed media and photo playback issues
+- Updated ChoiDujour Software Update UI with One UI 9.5 styling
+- Optimized Performance Mode & Adreno 618 GPU stability
+- Added App Lock Feature From One UI 9.5
+
+Notes
+
+- Download all 4 split parts (.00, .01, .02, .03) or update directly via UN1CA Software Updates (ChoiDujour).

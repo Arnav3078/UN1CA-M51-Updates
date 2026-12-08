@@ -188,6 +188,23 @@
       "version": "5.4.1-1ce52fb3",
       "incremental": 1795857743,
       "whats_new": "Automated Recovery OTA Flashing, Overclocked CPU/GPU Performance Profile & ChoiDujour System UID"
+    },
+    {
+      "datetime": 1796713298,
+      "device": "m51",
+      "filename": "UN1CA_5.5.0+-f87a4348_20261208_m51-decrypted-sign.zip",
+      "id": "45c06dfd6b747fa11960a5af1ec41bc9ba8632cb99815ff96bbe950a2559fbdc",
+      "patch": "2026-10-05",
+      "size": 5989209335,
+      "urls": [
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.0-m51/UN1CA_5.5.0%2B-f87a4348_20261208_m51-decrypted-sign.zip.00",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.0-m51/UN1CA_5.5.0%2B-f87a4348_20261208_m51-decrypted-sign.zip.01",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.0-m51/UN1CA_5.5.0%2B-f87a4348_20261208_m51-decrypted-sign.zip.02",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.0-m51/UN1CA_5.5.0%2B-f87a4348_20261208_m51-decrypted-sign.zip.03"
+      ],
+      "version": "5.5.0-f87a4348",
+      "incremental": 0,
+      "whats_new": "Added Advanced Customisations (Vought Project), ViPER4Android FX, Battery Info, Banking Shield, Play Integrity Auto-Updater, RKP Keybox Support, Side-FP Gestures & Camera/Remaster/Home Up Fixes"
     }
   ]
 }

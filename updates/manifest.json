@@ -205,6 +205,23 @@
       "version": "5.5.0-f87a4348",
       "incremental": 0,
       "whats_new": "Added Advanced Customisations (Vought Project), ViPER4Android FX, Battery Info, Banking Shield, Play Integrity Auto-Updater, RKP Keybox Support, Side-FP Gestures & Camera/Remaster/Home Up Fixes"
+    },
+    {
+      "datetime": 1797615440,
+      "device": "m51",
+      "filename": "UN1CA_5.5.5-625770d_20261218_m51-decrypted-sign.zip",
+      "id": "baf466d234542b6cfccd47b40c23a9683d1317dee1d1e85bd6c63827700b17b9",
+      "patch": "2026-11-05",
+      "size": 6101458841,
+      "urls": [
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.5-m51/UN1CA_5.5.5-625770d_20261218_m51-decrypted-sign.zip.00",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.5-m51/UN1CA_5.5.5-625770d_20261218_m51-decrypted-sign.zip.01",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.5-m51/UN1CA_5.5.5-625770d_20261218_m51-decrypted-sign.zip.02",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.5-m51/UN1CA_5.5.5-625770d_20261218_m51-decrypted-sign.zip.03"
+      ],
+      "version": "5.5.5-625770d",
+      "incremental": 0,
+      "whats_new": "iOS-Style Banner Switcher, AI Search, S23 Bixby & Wakeup, OneFluid, 4G+ CA, LostPrime 16 Dec Kernel, Pixel 6a PIF, Side-FP Gesture, AppLock Persistence, HDR & Stutter Fixes"
     }
   ]
 }

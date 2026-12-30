@@ -239,6 +239,23 @@
       "version": "5.5.6-e08ea86",
       "incremental": 0,
       "whats_new": "Working Wireless DeX & Smart View, Rootless Storage Test, ZRAM Re-enabled, OneFluid 4.200.5, Clean Flash Bootloop Fix, Perf Profile SELinux Fix, Private Album/Game Booster/4K Fixes, HW H.264 Decoder & Now Nudge/C2PA Fixes"
+    },
+    {
+      "datetime": 1798638443,
+      "device": "m51",
+      "filename": "UN1CA_5.5.7-c00c7e5_20261230_m51-decrypted-sign.zip",
+      "id": "a257c8a75f3f303de5a72c6c10f07a94661273712e33435e9d79248444da07c5",
+      "patch": "2026-12-05",
+      "size": 6137906889,
+      "urls": [
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.7-m51/UN1CA_5.5.7-c00c7e5_20261230_m51-decrypted-sign.zip.00",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.7-m51/UN1CA_5.5.7-c00c7e5_20261230_m51-decrypted-sign.zip.01",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.7-m51/UN1CA_5.5.7-c00c7e5_20261230_m51-decrypted-sign.zip.02",
+        "https://github.com/Arnav3078/UN1CA-M51-Updates/releases/download/5.5.7-m51/UN1CA_5.5.7-c00c7e5_20261230_m51-decrypted-sign.zip.03"
+      ],
+      "version": "5.5.7-c00c7e5",
+      "incremental": 0,
+      "whats_new": "Enabled Touch Sensitivity, Updated OneFluid to 4.204.4, Fixed One UI Home Crash Loop, Fixed Storage Test on Dirty Flash, Fixed Telegram Video Playback & Silenced Satellite Logcat Spam"
     }
   ]
 }
